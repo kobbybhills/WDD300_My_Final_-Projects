@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Twi Vocab Quiz</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <span class="twi-char">Ɛ</span> Twi Vocab
+        </div>
+        <nav>
+            <a href="index.html">Vocab List</a>
+            <a href="quiz.html">Take a Quiz</a>
+        </nav>
+    </header>
+
+    <main class="container">
+        <section id="quiz-section" class="card">
+            <h2 class="heading">Twi Vocabulary Quiz 📝</h2>
+            
+            <div id="quiz-area">
+                
+                <div id="question-card" class="card primary-bg" style="color: var(--accent-white); text-align: center; padding: 10px;">
+                    <p id="question-text" class="heading" style="margin: 0;">Loading Quiz...</p>
+                </div>
+                <div id="options-container" class="word-grid">
+                    </div>
+
+                <div id="status-footer" style="margin-top: 20px; display: flex; justify-content: space-between; align-items: center;">
+                    <p>Question: <span id="current-question-number">0</span> / <span id="total-questions">10</span></p>
+                    <p>Score: <span id="quiz-score">0</span></p>
+                </div>
+            </div>
+
+            <div id="results-area" style="display: none; text-align: center; padding: 40px;">
+                <h3 class="heading">Quiz Complete! 🎉</h3>
+                <p id="final-score-message">You scored X out of 10!</p>
+                <button id="restart-button" class="category-tag">Start New Quiz</button>
+            </div>
+
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Asante Twi Vocab Builder. Sincere efforts lead to great rewards.</p>
+    </footer>
+
+    <script type="module" src="js/quiz-app.js"></script> 
+</body>
+</html>

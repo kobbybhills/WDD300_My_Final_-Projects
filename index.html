@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Asante Twi Vocab Builder</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <span class="twi-char">ASANTE TWI "Ɛ"</span> Vocabs
+        </div>
+        <nav>
+            <a href="index.html">Vocab List</a>
+            <a href="quiz.html">Take a Quiz</a>
+        </nav>
+    </header>
+
+    <main class="container">
+        <section id="quote-section" class="card primary-bg">
+            <h2 class="heading">Daily Inspiration 🚀</h2>
+            <p id="motivational-quote">Loading a motivational quote to keep you going...</p>
+        </section>
+
+        <section id="filter-section">
+            <input type="text" id="search-bar" placeholder="Type Twi or English word...">
+            <select id="category-filter">
+                <option value="all">All Categories</option>
+                </select>
+        </section>
+
+        <section id="vocab-list">
+            <h2 class="heading">All Words</h2>
+            <div id="vocab-container" class="word-grid">
+                </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Asante Twi Vocab Builder. Sincere efforts lead to great rewards.</p>
+    </footer>
+
+    <script type="module" src="js/app.js"></script>
+</body>
+</html>

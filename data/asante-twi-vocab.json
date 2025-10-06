@@ -1,0 +1,92 @@
+[
+    {
+        "id": 1,
+        "word": "Akwaaba",
+        "english": "Welcome",
+        "category": "Greetings",
+        "example": "Akwaaba! Yɛn wura kyerɛ sɛ wonsi so.",
+        "difficulty": "Easy",
+        "audio_link": "audio/akwaaba.mp3"
+    },
+    {
+        "id": 2,
+        "word": "Mepa wo kyɛw",
+        "english": "Please / Excuse me",
+        "category": "Phrases",
+        "example": "Mepa wo kyɛw, w'afa m'akyi?",
+        "difficulty": "Easy",
+        "audio_link": "audio/mepawokyew.mp3"
+    },
+    {
+        "id": 3,
+        "word": "Adidie",
+        "english": "Food / Eating",
+        "category": "Food",
+        "example": "Adidie yɛ den kɛseɛ. (Food is very important.)",
+        "difficulty": "Medium",
+        "audio_link": "audio/adidie.mp3"
+    },
+    {
+        "id": 4,
+        "word": "Kakra",
+        "english": "A little bit",
+        "category": "Quantities",
+        "example": "Mepɛ nsuo kakra. (I want a little water.)",
+        "difficulty": "Easy",
+        "audio_link": "audio/kakra.mp3"
+    },
+    {
+        "id": 5,
+        "word": "Abofra",
+        "english": "Child",
+        "category": "People",
+        "example": "Abofra no redi agorɔ. (The child is playing.)",
+        "difficulty": "Medium",
+        "audio_link": "audio/abofra.mp3"
+    },
+    {
+        "id": 6,
+        "word": "Hwɛ",
+        "english": "Look / Watch",
+        "category": "Verbs",
+        "example": "Hwɛ wo ho yie! (Look after yourself well!)",
+        "difficulty": "Medium",
+        "audio_link": "audio/hwe.mp3"
+    },
+    {
+        "id": 7,
+        "word": "Apem",
+        "english": "One thousand",
+        "category": "Numbers",
+        "example": "Wɔn dodoɔ yɛ apem. (Their number is one thousand.)",
+        "difficulty": "Hard",
+        "audio_link": "audio/apem.mp3"
+    },
+    {
+        "id": 8,
+        "word": "Afiase",
+        "english": "Prison / Jail",
+        "category": "Places",
+        "example": "Ɔkɔɔ afiase. (He went to prison.)",
+        "difficulty": "Hard",
+        "audio_link": "audio/afiase.mp3"
+    },
+    {
+        "id": 9,
+        "word": "Yɛ",
+        "english": "To do / To be",
+        "category": "Verbs",
+        "example": "Yɛ adwuma yie. (Do the work well.)",
+        "difficulty": "Easy",
+        "audio_link": "audio/ye.mp3"
+    },
+    {
+        "id": 10,
+        "word": "Sikafuturu",
+        "english": "Gold dust",
+        "category": "Objects",
+        "example": "Wɔn kura sikafuturu pii. (They hold much gold dust.)",
+        "difficulty": "Hard",
+        "audio_link": "audio/sikafuturu.mp3"
+    }
+]
